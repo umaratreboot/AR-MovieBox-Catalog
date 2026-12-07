@@ -1,0 +1,17 @@
+{
+    "version":  1,
+    "items":  [
+                  {
+                      "catalog_id":  "blender-bbb-2008",
+                      "title":  "Big Buck Bunny",
+                      "media_type":  "movie",
+                      "year":  "2008",
+                      "genre":  "Animation",
+                      "format":  "mp4",
+                      "media_url":  "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4",
+                      "description":  "An animated short film by the Blender Foundation.",
+                      "attribution":  "Copyright Blender Foundation, CC BY 3.0",
+                      "license_url":  "https://creativecommons.org/licenses/by/3.0/"
+                  }
+              ]
+}
