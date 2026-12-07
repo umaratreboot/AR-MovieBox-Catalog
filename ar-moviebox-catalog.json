@@ -1,5 +1,5 @@
 {
-    "version":  1,
+    "version":  2,
     "items":  [
                   {
                       "catalog_id":  "blender-bbb-2008",
@@ -11,6 +11,18 @@
                       "media_url":  "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4",
                       "description":  "An animated short film by the Blender Foundation.",
                       "attribution":  "Copyright Blender Foundation, CC BY 3.0",
+                      "license_url":  "https://creativecommons.org/licenses/by/3.0/"
+                  },
+                  {
+                      "catalog_id":  "blender-sintel-2010",
+                      "title":  "Sintel",
+                      "media_type":  "movie",
+                      "year":  "2010",
+                      "genre":  "Animation / Fantasy",
+                      "format":  "mkv",
+                      "media_url":  "https://mirror.freedif.org/blender/demo/movies/Sintel.2010.1080p.mkv",
+                      "description":  "A young warrior searches for her lost dragon.",
+                      "attribution":  "Copyright Blender Foundation | durian.blender.org",
                       "license_url":  "https://creativecommons.org/licenses/by/3.0/"
                   }
               ]
